@@ -54,7 +54,7 @@ A robust, scalable job queue system built with NestJS, BullMQ, Redis, and Postgr
 ### 1. Clone and Setup
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/sayanwastaken/Job-queue-be
 cd job-queue-be
 npm install
 ```
