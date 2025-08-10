@@ -222,8 +222,6 @@ curl -X POST http://localhost:3000/jobs \
 
 ### 2. Job Processing Flow
 
-```mermaid
-graph TD
     A[Client Creates Job] --> B[Job Stored in DB]
     B --> C[Job Added to Redis Queue]
     C --> D[Worker Picks Up Job]
@@ -237,7 +235,7 @@ graph TD
     J -->|No| L[Job Status: FAILED (Final)]
     H --> M[Store Result & Logs]
     L --> N[Store Error & Logs]
-```
+
 
 ### 3. Job Status Monitoring
 
